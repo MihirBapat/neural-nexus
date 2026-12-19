@@ -104,7 +104,7 @@ Neural Nexus puts all of it in one place. An RM can:
 | `/dashboard/:runId` | Both | Full analysis view of a saved run |
 
 ---
-
+Prototype Link : https://neural-nexus-mind-spark-26.vercel.app/
 ## 🎬 Platform Walkthrough
 
 > Every screenshot below comes from the running application. The names, balances and cases are **fictitious demo data**, and
